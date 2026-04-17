@@ -2,6 +2,8 @@
 
 Mobile-first **Theme Park Sim** web app: neon grid park builder with swipe-to-pan controls, local level progression, daily **check-in** on Base mainnet, and **ERC-8021** builder attribution via `ox`.
 
+**Production:** [theme-park-sim.vercel.app](https://theme-park-sim.vercel.app)
+
 ## Repo layout
 
 - **`web/`** — Next.js App Router (deploy this folder to Vercel; **Root Directory = `web`**).

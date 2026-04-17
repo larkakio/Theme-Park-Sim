@@ -20,11 +20,11 @@ const orbitron = Orbitron({
 });
 
 const baseAppId =
-  process.env.NEXT_PUBLIC_BASE_APP_ID ?? "theme-park-sim-local-dev";
+  process.env.NEXT_PUBLIC_BASE_APP_ID ?? "69e1d5b14fad9b3194127cb0";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://theme-park-sim.vercel.app",
   ),
   title: "Theme Park Sim",
   description: "Neon grid theme park builder on Base",
